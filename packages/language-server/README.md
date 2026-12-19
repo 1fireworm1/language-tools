@@ -3,7 +3,7 @@
 A language server (implementing the [language server protocol](https://microsoft.github.io/language-server-protocol/))
 for Svelte.
 
-Requires Node 12 or later.
+The standalone server's [package.json](https://github.com/sveltejs/language-tools/blob/master/packages/language-server/package.json) declares Node.js 18 or later. If your package manager enforces engine requirements, the current Svelte 5 formatter dependency requires Node.js 20 or later.
 
 ## What is a language server?
 
